@@ -1,29 +1,146 @@
-# Welcome to your Lovable project
+# Mohd Amir Khan - Full-Stack Developer Portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+Personal portfolio website showcasing my experience, skills, projects, certifications, and contact information as a Full-Stack Developer.
 
-## Build with Lovable
+🌐 **Live Website:** https://YOUR-DOMAIN.com
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+---
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## About
 
-## Development
+This portfolio represents my journey as a Computer Science Engineering student and Full-Stack Developer.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+I build modern web applications across the frontend and backend, with a focus on creating practical, responsive, and maintainable products.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+The portfolio includes:
 
-## Built with
+- About & development journey
+- Technical skills
+- Internship experience
+- Selected projects
+- Certifications
+- Contact information
+- Resume
 
-- TanStack Start
-- TypeScript
+---
+
+## Featured Projects
+
+### ImageResizo
+
+A privacy-first image optimization tool that processes images directly in the browser.
+
+**Tech Stack:**
+
+- Next.js
 - React
+- TypeScript
 - Tailwind CSS
+- Canvas API
+
+🔗 **Website:** https://imageresizo.com
+
+---
+
+### AuthCore API
+
+A reusable authentication and authorization backend service.
+
+**Tech Stack:**
+
+- Node.js
+- Express.js
+- PostgreSQL
+- Prisma ORM
+- JWT
+- bcrypt
+- Zod
+
+🔗 **GitHub:** https://github.com/maxmirkhn/auth-core-api
+
+---
+
+### BookWorm
+
+A full-stack library management system for managing books, members, and lending activities.
+
+**Tech Stack:**
+
+- React
+- Redux Toolkit
+- Node.js
+- Express.js
+- MongoDB
+- Cloudinary
+- JWT
+
+🔗 **GitHub:** https://github.com/maxmirkhn/BookStoreProject
+
+---
+
+## Tech Stack
+
+### Languages
+
+- Java
+- JavaScript
+- TypeScript
+
+### Frontend
+
+- React.js
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5
+- CSS3
+
+### Backend
+
+- Node.js
+- Express.js
+- REST APIs
+- JWT
+- Prisma ORM
+- Zod
+- bcrypt
+
+### Databases
+
+- PostgreSQL
+- MongoDB
+
+### Cloud & DevOps
+
+- Docker
+- Vercel
+- Render
+- Cloudinary
+
+### Tools
+
+- Git
+- GitHub
+- Postman
+- VS Code
+
+---
+
+## Certifications
+
+- AWS Cloud Quest: Cloud Practitioner
+- HackerRank Software Engineer Intern Certificate
+- HackerRank React (Basic) Certificate
+- AI Agents for Beginners
+
+---
+
+## Getting Started
+
+To run the portfolio locally, make sure you have Node.js and npm installed.
+
+### Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/portfolio.git
+cd portfolio
