@@ -4,6 +4,7 @@ import { FiArrowUpRight, FiGithub } from "react-icons/fi";
 import { projects } from "../data/profile";
 import SectionHeading from "./ui/SectionHeading";
 import BuildFlowVisual from "./BuildFlowVisual";
+import SoloRiseVisual from "./SoloRiseVisual";
 
 function BrowserShot({ src, alt, url }) {
   return (
@@ -107,12 +108,15 @@ function ProjectCard({ project, index, total, progress }) {
               </span>
             )}
           </div>
+          {project.note && <p className="mt-3 font-mono text-[11px] text-ash">{project.note}</p>}
         </div>
 
         {/* visual */}
-        <div className="mt-8 h-72 sm:h-80 md:mt-0 md:h-auto">
+        <div className="mt-8 h-80 sm:h-96 md:mt-0 md:h-[440px] md:self-center">
           {project.visual === "buildflow" ? (
             <BuildFlowVisual />
+          ) : project.visual === "solorise" ? (
+            <SoloRiseVisual />
           ) : (
             <BrowserShot src={project.image} alt={`${project.title} screenshot`} url={host} />
           )}

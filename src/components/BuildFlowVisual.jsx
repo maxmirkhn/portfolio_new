@@ -47,7 +47,7 @@ export default function BuildFlowVisual() {
 
       <div className="grid flex-1 grid-cols-[0.9fr_1.1fr]">
         {/* chat side */}
-        <div className="flex flex-col gap-3 border-r border-white/[0.07] p-3">
+        <div className="flex min-w-0 flex-col gap-3 border-r border-white/[0.07] p-3">
           <div className="ml-auto max-w-[95%] rounded-lg rounded-br-sm bg-bone px-2.5 py-2 leading-snug text-ink-950">
             {PROMPT.slice(0, typed)}
             {phase === "typing" && <span className="animate-blink">▍</span>}
@@ -88,7 +88,7 @@ export default function BuildFlowVisual() {
         </div>
 
         {/* preview side */}
-        <div className="relative bg-ink-900 p-3">
+        <div className="relative min-w-0 bg-ink-900 p-3">
           <div className="mb-2 flex items-center justify-between font-mono text-[10px] text-ash">
             <span>Preview</span>
             <span className={showPreview ? "text-signal" : ""}>{showPreview ? "● live" : "○ idle"}</span>
