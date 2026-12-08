@@ -164,8 +164,9 @@ export default function Hero() {
           >
             <span className="text-bone">~/now</span>
             <span>
-              building <span className="text-bone">BuildFlow AI</span>, an AI that designs whole
-              websites from a single sentence
+              just shipped <span className="text-bone">BuildFlow AI</span>, an AI website builder, and{" "}
+              <span className="text-bone">Solo Rise</span>, a habit tracker that plays like an RPG. Both are live
+              below
               <span className="ml-1 inline-block h-[1.05em] w-[0.55em] translate-y-[2px] animate-blink bg-bone" />
             </span>
           </motion.p>

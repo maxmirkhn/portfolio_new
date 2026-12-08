@@ -77,18 +77,36 @@ export const projects = [
     title: "BuildFlow AI",
     tagline: "AI website builder",
     year: "2026",
-    status: "Deploying soon",
-    desc: "A full-stack MERN platform that turns a plain-English prompt into a multi-file React + Tailwind website, with chat-based editing, live in-browser preview, one-click publishing and ZIP export.",
+    desc: "Describe a site in one sentence and get a real multi-file React + Tailwind project that runs live in the browser. Refine it by chatting, edit the code, then publish it to a public link or download it as a ZIP.",
     highlights: [
-      "Resilient Gemini integration: JSON-schema output, multi-model fallback, retries and output validation",
-      "JWT in httpOnly cookies, bcrypt hashing and per-user ownership checks",
-      "Atomic daily AI-usage limit with automatic refunds when a generation fails",
-      "Token-based UI system with day/night theming, debounced auto-save, search and filtering",
+      "Gemini with structured JSON output, response validation and automatic model fallback",
+      "JWT in httpOnly cookies, login rate limiting and security headers",
+      "Per-user daily AI quota enforced in one atomic database update, refunded if generation fails",
+      "Shipped on Vercel + Render, with an API rewrite so auth cookies stay on one domain",
     ],
-    tech: ["React", "Node.js", "Express", "MongoDB", "Gemini API", "Sandpack"],
+    tech: ["React 19", "Tailwind CSS 4", "Sandpack", "Express 5", "MongoDB Atlas", "Gemini API"],
     visual: "buildflow",
-    live: null,
+    live: "https://build-flow-ai-rust.vercel.app",
     github: "https://github.com/maxmirkhn/BuildFlow-ai",
+    note: "First load can take ~30 s while the free server wakes up",
+  },
+  {
+    id: "solorise",
+    title: "Solo Rise",
+    tagline: "Habit tracker RPG",
+    year: "2026",
+    desc: "A gamified habit tracker that turns daily habits into quests. Tick them off to earn XP, level your hero through 6 ranks, grow 5 stats and keep your streak alive, on the web, as an installable PWA or as an Android app.",
+    highlights: [
+      "Daily quests with difficulty-based XP that reset at each user's own local midnight",
+      "Forgiving streaks (1 missed day a week), a Perfect Day bonus and 14 badges with progress bars",
+      "One React codebase shipped as a website, an installable PWA and a native Android app via Capacitor",
+      "JWT in httpOnly cookies with a same-domain API rewrite, Zod validation and password-reset emails",
+    ],
+    tech: ["React", "TypeScript", "Tailwind CSS", "Express 5", "PostgreSQL", "Prisma", "PWA", "Capacitor"],
+    visual: "solorise",
+    live: "https://solo-rise-nine.vercel.app",
+    github: "https://github.com/maxmirkhn/solo-rise",
+    note: "Try the playable demo on the landing page, no sign-up needed",
   },
   {
     id: "imageresizo",
@@ -128,9 +146,9 @@ export const projects = [
 export const skills = [
   { group: "Languages", items: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"] },
   { group: "Frontend", items: ["React.js", "Next.js", "Tailwind CSS", "Responsive UI"] },
-  { group: "Backend", items: ["Node.js", "Express.js", "NestJS", "REST APIs", "JWT Auth"] },
+  { group: "Backend", items: ["Node.js", "Express.js", "NestJS", "REST APIs", "JWT Auth", "Zod"] },
   { group: "Database", items: ["MongoDB", "Mongoose", "PostgreSQL", "Prisma", "MySQL (basics)"] },
-  { group: "Mobile", items: ["Flutter (Android & web)"] },
+  { group: "Mobile", items: ["Flutter (Android & web)", "Capacitor (Android)", "PWA"] },
   { group: "Tools & Cloud", items: ["Git & GitHub", "Docker", "Postman", "Vercel", "Render", "Cloudflare", "AWS"] },
   { group: "Also", items: ["SEO", "Web Performance", "AI APIs (Gemini)"] },
 ];
@@ -160,7 +178,7 @@ export const education = [
 ];
 
 export const stats = [
-  { value: 4, suffix: "", label: "Projects built" },
+  { value: 6, suffix: "", label: "Projects built" },
   { value: 4, suffix: "", label: "Certifications" },
   { value: 2027, suffix: "", label: "Graduating" },
 ];
